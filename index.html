@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIXA PANEL SHOP</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#0b0d12;
+ color:white;
+}
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:20px 7%;
+ background:#141720;
+ border-bottom:1px solid #292d38;
+}
+.logo{font-size:23px;font-weight:bold;color:#e5b85c}
+nav a{color:white;text-decoration:none;margin-left:18px}
+.hero{
+ text-align:center;
+ padding:100px 20px;
+ background:linear-gradient(135deg,#171c29,#090b10);
+}
+.hero h1{font-size:42px;color:#e5b85c}
+.hero p{color:#aaa}
+.btn{
+ display:inline-block;
+ background:#e5b85c;
+ color:#111;
+ padding:13px 25px;
+ border-radius:7px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:15px;
+}
+.container{padding:40px 7%}
+h2{color:#e5b85c}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:20px;
+}
+.card{
+ background:#171b25;
+ padding:25px;
+ border:1px solid #292e3a;
+ border-radius:12px;
+ text-align:center;
+}
+.card h3{color:white}
+.card p{color:#aaa}
+.card a{color:#e5b85c}
+footer{
+ text-align:center;
+ padding:25px;
+ background:#141720;
+ color:#888;
+ margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">FIXA PANEL SHOP</div>
+ <nav>
+  <a href="#">Home</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero">
+ <h1>WELCOME TO FIXA PANEL SHOP</h1>
+ <p>Your Trusted Digital Products Store</p>
+ <a class="btn" href="#products">Explore Products</a>
+</section>
+
+<section class="container" id="products">
+ <h2>Our Categories</h2>
+ <div class="products">
+
+  <div class="card">
+   <h3>PC PANEL</h3>
+   <p>Premium PC Products</p>
+   <a href="#contact">Explore Now</a>
+  </div>
+
+  <div class="card">
+   <h3>IOS PANEL</h3>
+   <p>Premium iOS Products</p>
+   <a href="#contact">Explore Now</a>
+  </div>
+
+  <div class="card">
+   <h3>ANDROID PANEL</h3>
+   <p>Premium Android Products</p>
+   <a href="#contact">Explore Now</a>
+  </div>
+
+ </div>
+</section>
+
+<section class="container" id="contact">
+ <h2>Contact Us</h2>
+ <p>Need help? Contact our support team.</p>
+ <a class="btn" href="https://wa.me/">Contact Support</a>
+</section>
+
+<footer>
+ © 2026 FIXA PANEL SHOP. All Rights Reserved.
+</footer>
+
+</body>
+</html>
